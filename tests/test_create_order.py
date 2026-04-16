@@ -24,6 +24,6 @@ class TestCreateOrder:
     "comment": "Saske, come back to Konoha",
     "color": color
 }
-        response = requests.post (f"{Config.BASE_URL}/api/v1/orders", json=body)
-        assert response.status_code == 201
-        assert "track" in response.json()
+        create_response = requests.post (f"{Config.BASE_URL}/api/v1/orders", json=body)
+        assert create_response.status_code == 201
+        assert "track" in create_response.json()
